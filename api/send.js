@@ -1,6 +1,6 @@
 const nodemailer = require('nodemailer');
 
-const TO_EMAIL = process.env.CONTACT_TO_EMAIL || 'dev799224@gmail.com';
+const TO_EMAIL = process.env.CONTACT_TO_EMAIL || 'dk383594@gmail.com';
 const FROM_NAME = process.env.FROM_NAME || 'Portfolio Contact Form';
 
 const clean = (value, max = 500) =>
