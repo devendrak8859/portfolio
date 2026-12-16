@@ -1698,6 +1698,21 @@ font-size:0.875rem;
 margin:0;
 
 }
+.form-error {
+background:var(--error-bg);
+border:1px solid var(--error);
+border-radius:8px;
+padding:1rem;
+margin-top:1rem;
+color:var(--error);
+font-size:0.875rem;
+
+}
+.btn:disabled {
+opacity:0.7;
+cursor:not-allowed;
+
+}
 .footer {
 background:var(--section-dark);
 padding:2rem;
