@@ -1,4 +1,4 @@
 RewriteEngine On
 
 # Apache cannot run api/send.js. Send /api/send to the PHP endpoint.
-RewriteRule ^api/send$ api/send.php [L]
+RewriteRule ^api/send$ api/send-mail.php [L]
